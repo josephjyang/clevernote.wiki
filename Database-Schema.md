@@ -25,8 +25,9 @@
 |-------------|-----------|-----------------------|
 | id          | int       | not null, primary key |
 | name        | string    | not null              |
+| content     | text      |                       |
 | userId      | int       | not null, foreign key |
-| notebookId  | int       | not null, foreign key |
+| notebookId  | int       | foreign key           |
 
 * `userId` references `users` table
 * `notebookId` references `notebooks` table
@@ -46,8 +47,8 @@
 | Column name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | int       | not null, primary key |
-| userId      | int       | not null, foreign key |
+| noteId      | int       | not null, foreign key |
 | tagId       | int       | not null, foreign key |
 
-* `userId` references `users` table
+* `noteId` references `notes` table
 * `tagId` references `tags` table
