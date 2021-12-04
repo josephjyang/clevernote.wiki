@@ -1,4 +1,4 @@
-## 1. New Account Creation, Login/Log Out
+## 1. New Account Creation, Log In/Log Out
 * User can sign up, log in, and log out
 * Users can log in as a demo user
 * Users can't use certain features without being logged in
