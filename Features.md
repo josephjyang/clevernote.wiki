@@ -16,15 +16,7 @@
 * Logged-in users can create new notebooks
 * Logged-in users can add and remove notes to one of their existing notebooks
 
-## 5. Tags
-* Logged-in users can read, edit, and delete tags that they've created
-* Logged-in users can create new tags
-* Logged-in users can add/remove tags to/from one of their notes
-
-## 6. Search Notebooks
-* Logged-in users can search for notes in their notebooks by typing in queries into the search bar
-
-## 7. Production README
+## 5. Production README
 * Brief explanation of what the app is and does.
 * How to start development environment
 * Technologies used
@@ -34,3 +26,5 @@
 ## 8. Bonus Features
 * Rich-text editor
 * Reminders
+* Tags
+* Search
