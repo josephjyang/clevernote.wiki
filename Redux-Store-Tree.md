@@ -1,0 +1,15 @@
+* rootReducer
+  * sessionReducer
+    * SET_USER
+    * REMOVE_USER
+  * notesReducer
+    * LOAD_NOTES
+    * NEW_NOTE
+    * CLEAR_NOTES
+    * DELETE_NOTE
+    * LOAD_NOTEBOOKNOTES
+  * notebooksReducer
+    * LOAD_NOTEBOOKS
+    * NEW_NOTEBOOK
+    * CLEAR_NOTEBOOKS
+    * DELETE_NOTEBOOK
