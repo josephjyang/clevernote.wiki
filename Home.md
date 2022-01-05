@@ -1,7 +1,6 @@
-Welcome to the Clevrnote wiki!
+Welcome to the Clevernote wiki!
 
-## [Feature List](./Features)
-## [User Stories](./User-Stories)
+## [Feature List](./Feature-List)
 ## [Database Schema](./Database-Schema)
 ## [API Routes](./API-Documentation)
 ## [Frontend Routes](./Frontend-Routes)
