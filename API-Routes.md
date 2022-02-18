@@ -24,6 +24,14 @@
 `/api/users/:id/notebooks/:notebookId/notes`
 * GET - retrieves notes that are in a notebook that a user has created
 
+`/api/users/:id/tags`
+* GET - retrieves tags that a user has created
+* POST - creates a new tag for a user
+
+`/api/users/:id/tags/:tagId`
+* PUT - updates a tag that a user has created
+* DELETE - deletes a tag that a user has created
+
 `/api/notes/:id`
 * PUT - updates a note
 * DELETE - deletes a note
