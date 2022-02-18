@@ -13,3 +13,8 @@
     * NEW_NOTEBOOK
     * CLEAR_NOTEBOOKS
     * DELETE_NOTEBOOK
+  * tagsReducer
+    * LOAD_TAGS
+    * NEW_TAG
+    * CLEAR_TAGS
+    * DELETE_TAG
