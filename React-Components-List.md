@@ -1,5 +1,8 @@
+* About
+* AccountInfo
 * Dashboard
 * DemoLoginButton
+* EnterPassword
 * HomePage
 * LoginFormModal
 * Navigation
@@ -8,9 +11,14 @@
 * NotebookFormNew
 * NotebookFormUpdate
 * Notebooks
+* NotebookSidebar
 * NoteForm
-* NoteFormUpdate
 * Notes
 * NotesSidebar
 * SignupFormPage
+* Tag
+* TagFormDelete
+* TagFormNew
+* TagFormUpdate
+* Tags
 * UserDashboard
